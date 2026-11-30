@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>3D Рыбалка (Fisch)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <div id="coins">Монеты: 0 💰</div>
+        <div id="status">Нажми «Забросить», чтобы начать</div>
+    </div>
+
+    <!-- Мини-игра при поклёвке -->
+    <div id="minigame" class="hidden">
+        <div id="bar">
+            <div id="fish-icon">🐟</div>
+            <div id="catch-zone"></div>
+        </div>
+        <div id="progress-bg"><div id="progress-fill"></div></div>
+    </div>
+
+    <!-- Кнопка действия под большой палец -->
+    <button id="action-btn">🎣 ЗАБРОСИТЬ</button>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com"
+            }
+        }
+    </script>
+    <script type="module" src="game.js"></script>
+</body>
+</html>
